@@ -4,7 +4,6 @@
     "selector-class-pattern": null,
     "no-descending-specificity": null,
     "keyframes-name-pattern": null,
-    "no-duplicate-selectors": null,
-    "declaration-block-single-line-max-declarations": null
+    "no-duplicate-selectors": null
   }
 }
